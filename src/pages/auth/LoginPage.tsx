@@ -1,5 +1,5 @@
 
-import { Form } from "../../components/Form"
+import { Form } from "../../components/layout/Form"
 import { LogoIcon } from "../../components/icons/LogoIcon"
 
 export const LoginPage = () => {

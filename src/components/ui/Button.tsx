@@ -9,7 +9,7 @@ type ButtonProps = {
     disabled?: boolean;
 };
 
-export const AddButton = ({
+export const Button = ({
     children,
     onClick,
     type = "button",

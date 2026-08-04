@@ -1,4 +1,4 @@
-import { DateIcon } from "./icons/DateIcon"
+import { DateIcon } from "../icons/DateIcon"
 
 
 type HeaderProps = {

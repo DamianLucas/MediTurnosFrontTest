@@ -1,5 +1,6 @@
 import { NavLink } from "react-router"
-import { LogoIcon } from "./icons/LogoIcon"
+import { LogoIcon } from "../icons/LogoIcon"
+
 
 export const SideBar = () => {
     return (

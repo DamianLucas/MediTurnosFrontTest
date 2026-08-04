@@ -1,10 +1,10 @@
-type DashboardCardProps = {
+type CardProps = {
     titulo: string;
     valor: number;
     descripcion: string;
 };
 
-export const DashboardCard = ({ titulo, descripcion, valor }: DashboardCardProps) => {
+export const Card = ({ titulo, descripcion, valor }: CardProps) => {
     return (
         <div className="rounded-xl border bg-gray-800 px-4 py-3.5">
             <div className="mb-1.5 text-[11px]">
